@@ -4,6 +4,8 @@ I build machine learning projects in Python and turn them into web apps that peo
 I'm looking for **data analyst** and **junior machine learning** roles, and I'm open to
 remote work.
 
+**[Connect with me on LinkedIn](https://www.linkedin.com/in/sudip-basnet/)**
+
 ## Featured project: Loan Approval Prediction
 
 [![The dashboard of the loan approval app, with charts of 614 past applications](images/loan-dashboard.png)](https://loan-approval-prediction-5b7p.onrender.com)
