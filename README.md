@@ -41,7 +41,7 @@ The code for these is not public.
 
 ## Experience
 
-- **CEO and Django Developer**, Fovea I.T. Pvt. Ltd. (Aug 2026 to present)
+- **Managing Director and Django Developer**, Fovea I.T. Pvt. Ltd. (Aug 2026 to present)
 - **Head of IT Department and Project Manager**, Prime Gurkha (Jun 2024 to Jul 2026)
 - **.NET Developer Intern**, Neo Software Pvt. Ltd. (Jan 2024 to Apr 2024)
 
